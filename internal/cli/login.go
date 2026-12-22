@@ -36,7 +36,7 @@ func newConfigurationCmd(opts *rootOptions, use string, legacy bool) *cobra.Comm
 	cmd := &cobra.Command{
 		Use:   use,
 		Short: "Save PAT/GAT credentials to the local config file",
-		Long: `Configure the CLI with an API URL, Personal/Group Access Token, and tenant ID.
+		Long: `Configure the CLI with an API URL, Personal or Global Access Token, and tenant ID.
 
 The API does not issue credentials. Create a PAT or GAT in the web UI (or via
 an already-authenticated session), then run configure to store it locally.
